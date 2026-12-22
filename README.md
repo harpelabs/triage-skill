@@ -62,6 +62,11 @@ triage the folder of findings in ~/inbox/
 - **Adversarial pass before any verdict.** A verdict with no recorded
   counter-attempt is an assertion, not a triage.
 
+  ## Authors
+
+- **Castiel0x** ([@prize22](https://github.com/prize22)): creator
+- **Gabson0x** ([@Gabson0x](https://github.com/Gabson0x)): collaborator
+
 ## License
 
 MIT - see [LICENSE](LICENSE).
